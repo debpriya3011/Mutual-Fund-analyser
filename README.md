@@ -37,16 +37,26 @@ This is a desktop application for tracking and analyzing mutual funds. It allows
 ## 📸 Application Preview
 
 
-Dashboard	Fund Addition
-<img src="screenshots/Screenshot%202025-12-06%20204504.png" width="450"/>	<img src="screenshots/Screenshot%202025-12-06%20204642.png" width="450"/>	
-Portfolio	Technical Analysis
-<img src="screenshots/Screenshot%202025-12-06%20204642.png" width="450"/>	<img src="screenshots/Screenshot%202025-12-06%20204707.png" width="450"/>
-Report Generation	Client Management
-<img src="screenshots/Screenshot%202025-12-06%20204816.png" width="450"/>	<img src="screenshots/Screenshot%202025-12-06%20204833.png" width="450"/>
-Email/WhatsApp Reports	Portfolio Summary
-<img src="screenshots/Screenshot%202025-12-06%20204900.png" width="450"/>	<img src="screenshots/Screenshot%202025-12-06%20204917.png" width="450"/>
-Analysis View	Detailed Charts
-<img src="screenshots/Screenshot%202025-12-06%20204727.png" width="450"/>	<img src="screenshots/Screenshot%202025-12-06%20204754.png" width="450"/>
-Profit Calculator  Tax Estimation
-<img src="screenshots/Screenshot%202025-12-06%20205923.png" width="450"/>
-<img src="screenshots/Screenshot%202025-12-06%20205036.png" width="450"/>
+| Dashboard | Fund Addition |
+|-----------|---------------|
+| <img src="screenshots/Screenshot%202025-12-06%20204504.png" width="450"/> | <img src="screenshots/Screenshot%202025-12-06%20204642.png" width="450"/> |
+
+| Portfolio | Technical Analysis |
+|-----------|-------------------|
+| <img src="screenshots/Screenshot%202025-12-06%20204642.png" width="450"/> | <img src="screenshots/Screenshot%202025-12-06%20204707.png" width="450"/> |
+
+| Report Generation | Client Management |
+|------------------|------------------|
+| <img src="screenshots/Screenshot%202025-12-06%20204816.png" width="450"/> | <img src="screenshots/Screenshot%202025-12-06%20204833.png" width="450"/> |
+
+| Email / WhatsApp Reports | Portfolio Summary |
+|--------------------------|------------------|
+| <img src="screenshots/Screenshot%202025-12-06%20204900.png" width="450"/> | <img src="screenshots/Screenshot%202025-12-06%20204917.png" width="450"/> |
+
+| Analysis View | Detailed Charts |
+|--------------|----------------|
+| <img src="screenshots/Screenshot%202025-12-06%20204727.png" width="450"/> | <img src="screenshots/Screenshot%202025-12-06%20204754.png" width="450"/> |
+
+| Profit Calculator | Tax Estimation |
+|------------------|---------------|
+| <img src="screenshots/Screenshot%202025-12-06%20205923.png" width="450"/> | <img src="screenshots/Screenshot%202025-12-06%20205036.png" width="450"/> |
